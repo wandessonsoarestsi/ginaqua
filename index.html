@@ -114,6 +114,17 @@ section{padding:clamp(48px,7vw,88px) 0}
 .cta p{color:#c9d8ee;margin:12px 0 24px;max-width:32em}
 .cta .img{position:relative;min-height:280px}
 .cta .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}
+/* como chegar */
+.local{padding-top:0}
+.local .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:center}
+.local address{font-style:normal;font-size:18px;font-weight:600;color:var(--navy);margin:16px 0 6px;display:flex;gap:10px}
+.local address svg{width:24px;height:24px;flex:none;color:var(--blue);margin-top:2px}
+.local .hint{color:var(--soft);margin:0 0 24px}
+.go{display:grid;gap:12px;max-width:380px}
+.go .btn{justify-content:flex-start}
+.go .btn span{margin-left:auto;font-weight:600;font-size:14px;opacity:.75}
+.map{border-radius:18px;overflow:hidden;border:6px solid #fff;box-shadow:0 18px 40px rgba(11,42,91,.15);aspect-ratio:4/3;background:var(--tint)}
+.map iframe{width:100%;height:100%;border:0;display:block}
 footer{background:#071d40;color:#c9d8ee;font-size:15px}
 footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.4fr;gap:32px;padding-top:56px;padding-bottom:36px}
 footer h4{color:#fff;margin:0 0 12px;font-size:16px}
@@ -125,7 +136,7 @@ footer a:hover{color:#fff}
 .contact li{display:flex;gap:10px}
 .contact svg{width:18px;height:18px;flex:none;margin-top:3px;color:var(--cyan)}
 @media(max-width:1080px){.cards{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px}.links{display:none}}
-@media(max-width:860px){.hero .wrap,.about,.taf .wrap,.cta .wrap{grid-template-columns:minmax(0,1fr)}.collage{min-height:400px}.ph.a{height:360px}.ph.b{height:250px;top:130px}.revs{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:1fr 1fr}.cta .img{min-height:220px;margin:0 calc(-1*max(4vw,16px))}.cta .img img{-webkit-mask-image:linear-gradient(180deg,transparent,#000 40%);mask-image:linear-gradient(180deg,transparent,#000 40%)}}
+@media(max-width:860px){.hero .wrap,.about,.taf .wrap,.cta .wrap,.local .wrap{grid-template-columns:minmax(0,1fr)}.collage{min-height:400px}.ph.a{height:360px}.ph.b{height:250px;top:130px}.revs{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:1fr 1fr}.cta .img{min-height:220px;margin:0 calc(-1*max(4vw,16px))}.cta .img img{-webkit-mask-image:linear-gradient(180deg,transparent,#000 40%);mask-image:linear-gradient(180deg,transparent,#000 40%)}}
 @media(max-width:600px){.cards{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.nav .phone{display:none}.nav .brand img{height:36px}.nav .btn{margin-left:auto;padding:0 14px;min-height:42px;font-size:15px}.about .photos .tall{height:320px}.about .photos .sq{height:153px}footer .wrap{grid-template-columns:1fr}}
 @media(max-width:400px){.cards{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
@@ -150,12 +161,14 @@ footer a:hover{color:#fff}
 <symbol id="i-insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></g></symbol>
 <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
 <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+<symbol id="i-car" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 16V11l2-5h10l2 5v5M3 16h18v3H3z"/><circle cx="7.5" cy="13.5" r="1" fill="currentColor"/><circle cx="16.5" cy="13.5" r="1" fill="currentColor"/></g></symbol>
+<symbol id="i-nav" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M21 3L3 10.5l7.5 3 3 7.5z"/></symbol>
 </svg>
 
 <header class="nav">
 <div class="wrap">
 <a class="brand" href="#inicio"><img src="img/logo-ginaqua.svg" alt="Gináqua Natação e Hidroginástica" width="276" height="48"></a>
-<nav class="links" aria-label="Menu"><a href="#modalidades">Modalidades</a><a href="#sobre">Sobre</a><a href="#taf">TAF</a><a href="#avaliacoes">Avaliações</a><a href="#contato">Contato</a></nav>
+<nav class="links" aria-label="Menu"><a href="#modalidades">Modalidades</a><a href="#sobre">Sobre</a><a href="#taf">TAF</a><a href="#avaliacoes">Avaliações</a><a href="#localizacao">Como chegar</a><a href="#contato">Contato</a></nav>
 <a class="phone" href="https://wa.me/5583998494588"><svg><use href="#i-tel"/></svg>(83) 99849-4588</a>
 <a class="btn solid wa" href="#">Aula grátis</a>
 </div>
@@ -252,6 +265,23 @@ footer a:hover{color:#fff}
 </div>
 </section>
 
+<section class="local" id="localizacao">
+<div class="wrap">
+<div>
+<div class="kick">Como chegar</div>
+<h2>Venha conhecer a Gináqua</h2>
+<address><svg><use href="#i-pin"/></svg><span>Rua dos Milagres, 2000<br>Cristo Redentor, João Pessoa – PB</span></address>
+<p class="hint">Escolha o app e trace a rota direto do seu celular.</p>
+<div class="go">
+<a class="btn solid" id="go-maps" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Google Maps<span>Rota</span></a>
+<a class="btn ghost" id="go-waze" target="_blank" rel="noopener"><svg><use href="#i-nav"/></svg>Waze<span>Navegar</span></a>
+<a class="btn ghost" id="go-uber" target="_blank" rel="noopener"><svg><use href="#i-car"/></svg>Uber<span>Chamar carro</span></a>
+</div>
+</div>
+<div class="map"><iframe id="mapa" title="Mapa da Gináqua no Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+</div>
+</section>
+
 <section class="cta" id="contato">
 <div class="wrap">
 <div class="txt">
@@ -270,12 +300,12 @@ footer a:hover{color:#fff}
 <a class="brand" href="#inicio"><img src="img/logo-ginaqua-negativo.svg" alt="Gináqua Natação e Hidroginástica" width="276" height="48"></a>
 <p style="margin-top:14px">Água que transforma vidas. Saúde, aprendizado e qualidade de vida para crianças e adultos.</p>
 </div>
-<div><h4>Navegação</h4><ul><li><a href="#modalidades">Modalidades</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#taf">Preparação TAF</a></li><li><a href="#avaliacoes">Avaliações</a></li></ul></div>
+<div><h4>Navegação</h4><ul><li><a href="#modalidades">Modalidades</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#taf">Preparação TAF</a></li><li><a href="#avaliacoes">Avaliações</a></li><li><a href="#localizacao">Como chegar</a></li></ul></div>
 <div><h4>Modalidades</h4><ul id="flist"></ul></div>
 <div><h4>Contato</h4><ul class="contact">
 <li><svg><use href="#i-wa"/></svg><a class="wa" href="#">(83) 99849-4588</a></li>
 <li><svg><use href="#i-insta"/></svg><a href="https://www.instagram.com/ginaquanatacaoehidro/">@ginaquanatacaoehidro</a></li>
-<li><svg><use href="#i-pin"/></svg><a href="https://www.google.com/maps/search/?api=1&query=Academia+Gin%C3%A1qua+Nata%C3%A7%C3%A3o+e+Hidrogin%C3%A1stica+Jo%C3%A3o+Pessoa">Rua dos Milagres, 2000, Cristo Redentor<br>João Pessoa – PB</a></li>
+<li><svg><use href="#i-pin"/></svg><a href="https://www.google.com/maps/search/?api=1&query=Rua+dos+Milagres%2C+2000+-+Cristo+Redentor%2C+Jo%C3%A3o+Pessoa+-+PB">Rua dos Milagres, 2000, Cristo Redentor<br>João Pessoa – PB</a></li>
 <li><svg><use href="#i-clock"/></svg><span>Horários das turmas pelo WhatsApp</span></li>
 </ul></div>
 </div>
@@ -288,6 +318,12 @@ const WA='https://wa.me/5583998494588?text=';
 const msg=t=>WA+encodeURIComponent(t);
 document.querySelectorAll('a.wa').forEach(a=>{a.href=msg('Olá! Vim pelo site e quero agendar a aula experimental grátis.')});
 document.getElementById('wa-taf').href=msg('Olá! Vim pelo site e quero saber das turmas de preparação para o TAF.');
+const END='Rua dos Milagres, 2000 - Cristo Redentor, João Pessoa - PB';
+const E=encodeURIComponent(END);
+document.getElementById('mapa').src='https://www.google.com/maps?q='+E+'&z=16&output=embed';
+document.getElementById('go-maps').href='https://www.google.com/maps/dir/?api=1&destination='+E;
+document.getElementById('go-waze').href='https://waze.com/ul?q='+E+'&navigate=yes';
+document.getElementById('go-uber').href='https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[nickname]='+encodeURIComponent('Gináqua')+'&dropoff[formatted_address]='+E;
 const mods=[
 ['Natação Bebê','i-baby','img/aula-infantil.jpg','Os primeiros contatos com a água, com segurança, diversão e desenvolvimento da coordenação motora.','natação bebê'],
 ['Natação Infantil','i-kid','img/alunos-sorriso.jpg','Desenvolvimento motor, segurança e confiança no meio líquido, disciplina e muitas novas amizades.','natação infantil'],
