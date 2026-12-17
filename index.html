@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gináqua Natação e Hidro</title>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -38,9 +39,7 @@ h3{font:700 19px/1.2 Barlow,sans-serif;color:var(--navy)}
 header.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:20px;min-height:72px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand img{width:48px;height:48px;border-radius:50%;border:1px solid var(--line)}
-.brand b{font:800 22px/1 "Barlow Condensed",sans-serif;color:var(--navy);letter-spacing:.02em}
-.brand small{display:block;font:600 11px/1.2 Barlow,sans-serif;color:var(--blue)}
+.brand img{height:48px;width:auto}
 .links{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:15px}
 .links a{text-decoration:none;color:var(--ink)}
 .links a:hover{color:var(--blue)}
@@ -121,14 +120,13 @@ footer h4{color:#fff;margin:0 0 12px;font-size:16px}
 footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 footer a{text-decoration:none}
 footer a:hover{color:#fff}
-footer .brand b{color:#fff}
 .legal{border-top:1px solid #1a3563;font-size:13px;padding:16px 0;color:#8ea3c4}
 .legal .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:0;padding-bottom:0}
 .contact li{display:flex;gap:10px}
 .contact svg{width:18px;height:18px;flex:none;margin-top:3px;color:var(--cyan)}
 @media(max-width:1080px){.cards{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px}.links{display:none}}
 @media(max-width:860px){.hero .wrap,.about,.taf .wrap,.cta .wrap{grid-template-columns:minmax(0,1fr)}.collage{min-height:400px}.ph.a{height:360px}.ph.b{height:250px;top:130px}.revs{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:1fr 1fr}.cta .img{min-height:220px;margin:0 calc(-1*max(4vw,16px))}.cta .img img{-webkit-mask-image:linear-gradient(180deg,transparent,#000 40%);mask-image:linear-gradient(180deg,transparent,#000 40%)}}
-@media(max-width:600px){.cards{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.nav .phone{display:none}.nav .btn{margin-left:auto;padding:0 14px;min-height:42px;font-size:15px}.about .photos .tall{height:320px}.about .photos .sq{height:153px}footer .wrap{grid-template-columns:1fr}}
+@media(max-width:600px){.cards{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.nav .phone{display:none}.nav .brand img{height:36px}.nav .btn{margin-left:auto;padding:0 14px;min-height:42px;font-size:15px}.about .photos .tall{height:320px}.about .photos .sq{height:153px}footer .wrap{grid-template-columns:1fr}}
 @media(max-width:400px){.cards{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
@@ -156,7 +154,7 @@ footer .brand b{color:#fff}
 
 <header class="nav">
 <div class="wrap">
-<a class="brand" href="#inicio"><img src="img/logo.png" alt="Logo Gináqua"><span><b>GINÁQUA</b><small>Natação e Hidroginástica</small></span></a>
+<a class="brand" href="#inicio"><img src="img/logo-ginaqua.svg" alt="Gináqua Natação e Hidroginástica" width="276" height="48"></a>
 <nav class="links" aria-label="Menu"><a href="#modalidades">Modalidades</a><a href="#sobre">Sobre</a><a href="#taf">TAF</a><a href="#avaliacoes">Avaliações</a><a href="#contato">Contato</a></nav>
 <a class="phone" href="https://wa.me/5583998494588"><svg><use href="#i-tel"/></svg>(83) 99849-4588</a>
 <a class="btn solid wa" href="#">Aula grátis</a>
@@ -238,7 +236,7 @@ footer .brand b{color:#fff}
 </ul>
 <a class="btn cyan" href="#" id="wa-taf"><svg><use href="#i-wa"/></svg>Quero me preparar para o TAF</a>
 </div>
-<img src="img/taf.jpg" alt="Arte da Gináqua sobre a preparação para a prova de natação do TAF">
+<img src="img/taf.jpg" alt="Arte da Gináqua: Seu TAF começa aqui" style="max-width:400px">
 </div>
 </section>
 
@@ -269,7 +267,7 @@ footer .brand b{color:#fff}
 <footer>
 <div class="wrap">
 <div>
-<a class="brand" href="#inicio"><img src="img/logo.png" alt=""><span><b>GINÁQUA</b><small style="color:var(--cyan)">Natação e Hidroginástica</small></span></a>
+<a class="brand" href="#inicio"><img src="img/logo-ginaqua-negativo.svg" alt="Gináqua Natação e Hidroginástica" width="276" height="48"></a>
 <p style="margin-top:14px">Água que transforma vidas. Saúde, aprendizado e qualidade de vida para crianças e adultos.</p>
 </div>
 <div><h4>Navegação</h4><ul><li><a href="#modalidades">Modalidades</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#taf">Preparação TAF</a></li><li><a href="#avaliacoes">Avaliações</a></li></ul></div>
@@ -277,7 +275,7 @@ footer .brand b{color:#fff}
 <div><h4>Contato</h4><ul class="contact">
 <li><svg><use href="#i-wa"/></svg><a class="wa" href="#">(83) 99849-4588</a></li>
 <li><svg><use href="#i-insta"/></svg><a href="https://www.instagram.com/ginaquanatacaoehidro/">@ginaquanatacaoehidro</a></li>
-<li><svg><use href="#i-pin"/></svg><a href="https://www.google.com/maps/search/?api=1&query=Academia+Gin%C3%A1qua+Nata%C3%A7%C3%A3o+e+Hidrogin%C3%A1stica+Jo%C3%A3o+Pessoa">Rua dos Milagres, Cristo Redentor<br>João Pessoa – PB</a></li>
+<li><svg><use href="#i-pin"/></svg><a href="https://www.google.com/maps/search/?api=1&query=Academia+Gin%C3%A1qua+Nata%C3%A7%C3%A3o+e+Hidrogin%C3%A1stica+Jo%C3%A3o+Pessoa">Rua dos Milagres, 2000, Cristo Redentor<br>João Pessoa – PB</a></li>
 <li><svg><use href="#i-clock"/></svg><span>Horários das turmas pelo WhatsApp</span></li>
 </ul></div>
 </div>
@@ -297,7 +295,7 @@ const mods=[
 ['Hidroginástica','i-hidro','img/turma-hidro.jpg','Melhora o condicionamento, fortalece músculos e articulações e alivia dores e tensões.','hidroginástica'],
 ['Preparação TAF','i-medal','img/taf.jpg','Treino específico de técnica, resistência e velocidade para a prova de natação.','preparação para o TAF']];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('cards').innerHTML=mods.map(([n,ic,img,d,k])=>`<article class="card"><div class="pic"><img src="${img}" alt="" style="${img.includes('taf')?'object-position:20% 40%':''}"></div><div class="ic"><svg><use href="#${ic}"/></svg></div><div class="body"><h3>${esc(n)}</h3><p>${esc(d)}</p><a href="${esc(msg('Olá! Vim pelo site e quero saber das turmas de '+k+'.'))}">Ver horários →</a></div></article>`).join('');
+document.getElementById('cards').innerHTML=mods.map(([n,ic,img,d,k])=>`<article class="card"><div class="pic"><img src="${img}" alt="" style="${img.includes('taf')?'object-position:50% 22%':''}"></div><div class="ic"><svg><use href="#${ic}"/></svg></div><div class="body"><h3>${esc(n)}</h3><p>${esc(d)}</p><a href="${esc(msg('Olá! Vim pelo site e quero saber das turmas de '+k+'.'))}">Ver horários →</a></div></article>`).join('');
 document.getElementById('flist').innerHTML=mods.map(m=>`<li>${esc(m[0])}</li>`).join('');
 }
 </script>
